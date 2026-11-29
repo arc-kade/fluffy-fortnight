@@ -5,3 +5,4 @@ class ToDoSerializer(serializers.ModelSerializer):
     class Meta:
         model=ToDos
         fields="__all__"
+
