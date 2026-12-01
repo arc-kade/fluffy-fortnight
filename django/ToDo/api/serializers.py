@@ -1,8 +1,8 @@
 from rest_framework import serializers
-from todoapp.models import Todos
+from todoapp.models import ToDos
 
 class ToDoSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Todos
-        fields = "__all__"
-        
+        model=ToDos
+        fields="__all__"
+
