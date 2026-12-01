@@ -23,7 +23,7 @@ from todoapp import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path("",include("todoapp.urls")),
-    path("api",include("api.urls")),
+    path("api/",include("api.urls")),
 ]
 
 

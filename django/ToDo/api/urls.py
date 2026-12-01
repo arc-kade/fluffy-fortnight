@@ -4,5 +4,5 @@ from api import views
 
 urlpatterns =[
     path("list-create-task/",views.CreateListTask),
-    path("update-delete-task/",views.UpdateTask),
+    path("edit-task/<int:pk>/",views.UpdateTask),
 ]
