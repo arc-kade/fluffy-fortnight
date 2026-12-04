@@ -22,10 +22,12 @@ function AllBooks(){
             <section style={{display:"flex",gap:"50px",flexWrap:"wrap",padding:"60px"}}>
                 {
                     books.map((book)=>(
-                        
+                        <BookCard key={book.id} book_name={book.title} price={book.price} author={book.author} id={book.id} />
                     ))
                 }
             </section>
         </div>
     )
 }
+
+export default AllBooks
