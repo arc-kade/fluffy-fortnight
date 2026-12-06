@@ -81,7 +81,7 @@ DATABASES = {
         'NAME': 'bookhive_337',
         'USER': 'root',
         'HOST': 'localhost',
-        'PASSWORD':'root',
+        'PASSWORD':'MyNewPass',
     }
 }
 
